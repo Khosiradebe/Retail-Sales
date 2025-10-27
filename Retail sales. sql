@@ -1,0 +1,4 @@
+--Q1. Display all columns for all transactions.
+--Expected output: All columns
+SELECT*
+FROM KBS.KBS_SUBFOLDER.RETAIL_SALE;
